@@ -50,8 +50,12 @@ app.use(express.urlencoded({ extended: true }));
 
 
 app.use(cors({
-  origin: "https://autosparex-user.onrender.com"
+  origin: [
+    "https://autosparex-user.onrender.com",
+    "https://autosparex-admin.onrender.com"
+  ]
 }));
+
 // app.use(cors({
 //   origin: [
 //     "http://localhost:3000",

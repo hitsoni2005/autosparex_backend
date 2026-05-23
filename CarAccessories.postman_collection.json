@@ -4,7 +4,7 @@
     "description": "Complete API collection for Car Accessories Catalog and Ordering Platform",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
-  "variable": [{ "key": "base_url", "value": "http://localhost:8000", "type": "string" }],
+  "variable": [{ "key": "base_url", "value": "https://autosparex-backend.onrender.com", "type": "string" }],
   "item": [
     {
       "name": "🔐 Common",
