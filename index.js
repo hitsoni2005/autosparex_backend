@@ -50,13 +50,18 @@ app.use(express.urlencoded({ extended: true }));
 
 app.use(cors({
   origin: [
-    "http://localhost:3000", "http://localhost:3001",
-    "http://localhost:5173", "http://localhost:5174",
-    "https://your-frontend.onrender.com", // ← replace with your actual frontend URL
+    "http://localhost:3000",
+    "http://localhost:3001",
+    "http://localhost:5173",
+    "http://localhost:5174",
+    "https://autosparex-user.onrender.com"
   ],
   credentials: true,
-  methods: ["GET", "POST", "PUT", "DELETE"],
+  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"]
 }));
+
+app.options("*", cors());
 
 app.use("/uploads/products", express.static("uploads/products"));
 app.use("/uploads/profiles", express.static("uploads/profiles"));
